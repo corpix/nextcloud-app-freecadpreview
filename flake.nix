@@ -24,7 +24,7 @@
         '';
         meta = {
           description = "Nextcloud preview provider for FreeCAD (.FCStd) files";
-          homepage = "https://github.com/corpix/nextcloud-freecad-preview";
+          homepage = "https://github.com/corpix/nextcloud-app-freecadpreview";
           license = pkgs.lib.licenses.agpl3Only;
           platforms = pkgs.lib.platforms.all;
         };
