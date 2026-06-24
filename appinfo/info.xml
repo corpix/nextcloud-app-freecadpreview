@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+    <id>freecadpreview</id>
+    <name>FreeCAD Preview</name>
+    <summary>Thumbnails for FreeCAD (.FCStd) files</summary>
+    <description><![CDATA[
+Generates previews for FreeCAD documents by extracting the thumbnail embedded
+in the .FCStd archive. Requires the document to be saved with
+"Save thumbnail into project when saving document" enabled in FreeCAD.
+    ]]></description>
+    <version>0.1.0</version>
+    <licence>agpl</licence>
+    <author>Dmitry Moskowski</author>
+    <namespace>FreeCADPreview</namespace>
+    <category>files</category>
+    <bugs>https://github.com/corpix/nextcloud-freecad-preview/issues</bugs>
+    <dependencies>
+        <nextcloud min-version="30" max-version="32"/>
+    </dependencies>
+</info>

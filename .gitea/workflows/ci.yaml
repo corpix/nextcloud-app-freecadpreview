@@ -1,0 +1,24 @@
+name: ci
+on:
+  pull_request:
+  push:
+    branches:
+      - master
+concurrency:
+  group: ${{ github.workflow }}-${{ github.head_ref || github.run_id }}
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: nix
+    steps:
+      - name: git config
+        run: git config --global url.'https://git.tatikoma.dev'.insteadOf 'ssh://gitea@git.tatikoma.dev:2222'
+      - uses: https://git.tatikoma.dev/corpix/checkout-action@v3
+        with:
+          fetch-depth: 50
+      - name: build devShell
+        run: nix build --show-trace -L .#devShells.x86_64-linux.default
+      - name: lint
+        run: >-
+          nix develop .#default --command
+          bash -c 'find lib -name "*.php" -print0 | xargs -0 -n1 php -l'
