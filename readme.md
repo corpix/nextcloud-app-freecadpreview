@@ -8,6 +8,15 @@ document` enabled, FreeCAD embeds `thumbnails/Thumbnail.png` inside it. This app
 extracts that PNG and serves it as the Nextcloud preview. Files saved without an
 embedded thumbnail produce no preview (the provider returns null).
 
+## Screenshots
+
+Here is how it looks inside FreeCAD vs how it looks inside Nextcloud directory:
+
+<img width="2562" height="1416" alt="image" src="https://github.com/user-attachments/assets/62609c6a-4766-41bb-a658-d65384d55dd2" />
+
+<img width="828" height="402" alt="image" src="https://github.com/user-attachments/assets/d2799d67-a460-46a9-89a2-ee068cb7d66c" />
+
+
 ## Development
 
 ```
