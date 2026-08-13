@@ -2,6 +2,8 @@
 
 Preview provider that generates thumbnails for FreeCAD (`.FCStd`) files.
 
+Compatible with Nextcloud 32, 33, and 34.
+
 A `.FCStd` file is a zip archive. When a document is saved with
 `Edit -> Preferences -> Document -> Save thumbnail into project when saving
 document` enabled, FreeCAD embeds `thumbnails/Thumbnail.png` inside it. This app

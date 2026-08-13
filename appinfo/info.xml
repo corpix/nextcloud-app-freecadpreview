@@ -16,6 +16,6 @@ in the .FCStd archive. Requires the document to be saved with
     <category>files</category>
     <bugs>https://github.com/corpix/nextcloud-freecad-preview/issues</bugs>
     <dependencies>
-        <nextcloud min-version="30" max-version="32"/>
+        <nextcloud min-version="32" max-version="34"/>
     </dependencies>
 </info>
