@@ -2,14 +2,14 @@
   description = "Nextcloud preview provider for FreeCAD (.FCStd) files";
 
   inputs = {
-    nixpkgs.url = "tarball+https://git.tatikoma.dev/omnixiah/nixpkgs/archive/omnixiah.tar.gz";
+    omnixiah.url = "tarball+https://git.tatikoma.dev/omnixiah/omnixiah/archive/master.tar.gz";
   };
 
-  outputs = { self, nixpkgs }:
+  outputs = { self, omnixiah }:
     let
       systems = [ "x86_64-linux" "aarch64-linux" ];
       forAllSystems = f:
-        nixpkgs.lib.genAttrs systems (system: f (import nixpkgs { inherit system; }));
+        omnixiah.lib.genAttrs systems (system: f omnixiah.pkgs.${system});
 
       mkApp = pkgs: pkgs.stdenvNoCC.mkDerivation {
         pname = "nextcloud-app-freecadpreview";
