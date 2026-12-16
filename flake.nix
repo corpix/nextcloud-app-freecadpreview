@@ -2,7 +2,7 @@
   description = "Nextcloud preview provider for FreeCAD (.FCStd) files";
 
   inputs = {
-    nixpkgs.url = "tarball+https://git.tatikoma.dev/corpix/nixpkgs/archive/corpix.tar.gz";
+    nixpkgs.url = "tarball+https://git.tatikoma.dev/omnixiah/nixpkgs/archive/omnixiah.tar.gz";
   };
 
   outputs = { self, nixpkgs }:

@@ -2,15 +2,15 @@
   "nodes": {
     "nixpkgs": {
       "locked": {
-        "lastModified": 1782254168,
-        "narHash": "sha256-7JyGIaSApAODThpQWQMYmnqvRBCbOn3lslJcx957d88=",
-        "rev": "f3cdd8c50113bfef1642553f5170abf2c8bb497a",
+        "lastModified": 1796368551,
+        "narHash": "sha256-iaSWuiSzJAh7jo1dV7gugk1+CqF7QKEpMZjufwuEtMA=",
+        "rev": "9b8c4a1d1bbb063cb2deeb6920bb90dbd80dbc14",
         "type": "tarball",
-        "url": "https://git.tatikoma.dev/api/v1/repos/corpix/nixpkgs/archive/f3cdd8c50113bfef1642553f5170abf2c8bb497a.tar.gz"
+        "url": "https://git.tatikoma.dev/api/v1/repos/omnixiah/nixpkgs/archive/9b8c4a1d1bbb063cb2deeb6920bb90dbd80dbc14.tar.gz"
       },
       "original": {
         "type": "tarball",
-        "url": "https://git.tatikoma.dev/corpix/nixpkgs/archive/corpix.tar.gz"
+        "url": "https://git.tatikoma.dev/omnixiah/nixpkgs/archive/omnixiah.tar.gz"
       }
     },
     "root": {
